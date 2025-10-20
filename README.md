@@ -5,7 +5,7 @@ The World Happiness analysis is a data analytics project examining how key socio
 
 Two main questions were explored:  
 1) To what extent is GDP per capita a predictor of the overall happiness rating for adults?  
-2) What predictors contribute to changes in happiness with indicators such as GDP, social support, life expectancy, freedom of , and generosity over time?  
+2) What predictors contribute to changes in happiness with indicators such as GDP, social support, life expectancy, freedom of choice, and generosity over time?  
 
 The objective of the analysis was completed in RStudio, including both simple and multiple linear regressions, and followed with visualization to address influences of a factor from year to year. Results indicated that social support and GDP indicated the happiest factors, elevated freedom to choose as a contribution to happiness during the years 2019 to 2024.  
 
